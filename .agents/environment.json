@@ -1,0 +1,9 @@
+{
+  "install": "if ! command -v jekyll >/dev/null 2>&1 || ! dpkg -s ruby-jekyll-seo-tag >/dev/null 2>&1; then sudo DEBIAN_FRONTEND=noninteractive apt-get update && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends jekyll ruby-jekyll-seo-tag; fi",
+  "terminals": [
+    {
+      "name": "Jekyll Dev Server",
+      "command": "jekyll serve --host 127.0.0.1 --port 4000 --destination /tmp/gmeidev-site --disable-disk-cache"
+    }
+  ]
+}
