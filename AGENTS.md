@@ -17,4 +17,9 @@ This repository is the source for Guobiao Mei's personal website, hosted on GitH
 - Keep the repo clean (there is no `.gitignore`): run local builds/previews with `--destination /tmp/gmeidev-site --disable-disk-cache`:
   - Build: `jekyll build --destination /tmp/gmeidev-site --disable-disk-cache`
   - Serve: `jekyll serve --host 127.0.0.1 --port 4000 --destination /tmp/gmeidev-site --disable-disk-cache`
-- Non-site files at the repo root must be listed under `exclude:` in `_config.yml` so they are not published to GitHub Pages.
+- Dot-directories (such as `.agents/`) are excluded by Jekyll automatically, whereas non-site files at the repo root (such as `AGENTS.md`, `README.md`, `CNAME`) must be listed under `exclude:` in `_config.yml` so they are not published to GitHub Pages.
+
+## Git & PR Workflow
+
+- Make repository changes on a new branch off an up-to-date `main` and open a pull request rather than pushing directly to `main`.
+- When creating PRs with `gh`, pass `--repo guobiao/gmeidev.github.io --head <branch>` explicitly (plain `gh pr create` can abort with a false "must first push" error even after `git push -u`).
