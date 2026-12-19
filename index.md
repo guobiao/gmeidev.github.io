@@ -1,6 +1,8 @@
 ---
 layout: default
 is_home: true
+description: "Senior Staff Software Engineer at Google in the Greater Boston Area. Ph.D. in Computer Science specializing in machine learning, large-scale backend systems, and Search ranking infrastructure."
+image: /assets/images/og-image.png
 ---
 
 <section class="hero-card hero-card-padded" aria-label="Introduction and contact">
@@ -23,7 +25,7 @@ is_home: true
       </svg>
       gmei@gmei.dev
     </a>
-    <a class="action-pill" href="https://www.linkedin.com/in/guobiao/">
+    <a class="action-pill" href="https://www.linkedin.com/in/guobiao/" rel="me">
       <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
         <rect width="4" height="12" x="2" y="9"/>
@@ -31,7 +33,7 @@ is_home: true
       </svg>
       LinkedIn · in/guobiao
     </a>
-    <a class="action-pill action-pill-radio" href="/n1ui">
+    <a class="action-pill action-pill-radio" href="/n1ui/">
       <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"/>
         <path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"/>
@@ -61,6 +63,7 @@ is_home: true
           <path d="M19.967 17.484A4 4 0 0 1 18 18"/>
         </svg>
       </div>
+      <h3 class="highlight-title">AI &amp; ML Research</h3>
       <p class="highlight-text">Ph.D. in Computer Science with a research foundation in machine learning and AI.</p>
     </div>
     <div class="highlight-card">
@@ -70,6 +73,7 @@ is_home: true
           <polyline points="8 6 2 12 8 18"/>
         </svg>
       </div>
+      <h3 class="highlight-title">Large-Scale Systems</h3>
       <p class="highlight-text">Hands-on experience building large-scale backend systems and data infrastructure across Search, Flights, and Ads.</p>
     </div>
     <div class="highlight-card">
@@ -81,6 +85,7 @@ is_home: true
           <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
         </svg>
       </div>
+      <h3 class="highlight-title">Engineering Leadership</h3>
       <p class="highlight-text">Over a decade of technical leadership and engineering management across distributed teams.</p>
     </div>
   </div>
@@ -99,7 +104,7 @@ is_home: true
           <h4 class="role-title">Senior Staff Software Engineer</h4>
           <span class="role-period">October 2023 – Present</span>
         </div>
-        <p class="role-location">Cambridge, Massachusetts, United States</p>
+        <p class="role-location">Cambridge, Massachusetts</p>
         <p class="role-desc">Lead and manage multiple teams owning data pipelines and data products that turn large-scale Google Search activity logs into ranking signals.</p>
       </article>
       <article class="timeline-item">
@@ -107,7 +112,7 @@ is_home: true
           <h4 class="role-title">Staff Software Engineer</h4>
           <span class="role-period">October 2016 – October 2023</span>
         </div>
-        <p class="role-location">Cambridge, Massachusetts, United States</p>
+        <p class="role-location">Cambridge, Massachusetts</p>
         <p class="role-desc">Led and managed a distributed team (Cambridge, MA and Los Angeles, CA) building and operating data pipelines for Search ranking signal generation.</p>
       </article>
       <article class="timeline-item">
@@ -115,7 +120,7 @@ is_home: true
           <h4 class="role-title">Senior Software Engineer</h4>
           <span class="role-period">April 2011 – October 2016</span>
         </div>
-        <p class="role-location">Cambridge, Massachusetts, United States</p>
+        <p class="role-location">Cambridge, Massachusetts</p>
         <p class="role-desc">Led the Search Analysis team, developing libraries, tools, and infrastructure for analyzing Google Search user activity data.</p>
         <p class="role-desc">Developed backend systems on the Flight Search team powering <a href="https://www.google.com/flights">google.com/flights</a>.</p>
       </article>
@@ -124,7 +129,7 @@ is_home: true
           <h4 class="role-title">Software Engineer</h4>
           <span class="role-period">October 2008 – April 2011</span>
         </div>
-        <p class="role-location">Los Angeles, California, United States</p>
+        <p class="role-location">Los Angeles, California</p>
         <p class="role-desc">Developed backend systems—and later served as Technical Lead—in the Ads organization, helping advertisers place ads on the most relevant Google Display Network inventory.</p>
       </article>
       <article class="timeline-item">
@@ -132,7 +137,7 @@ is_home: true
           <h4 class="role-title">Software Engineer Intern</h4>
           <span class="role-period">June 2007 – September 2007</span>
         </div>
-        <p class="role-location">Mountain View, California, United States</p>
+        <p class="role-location">Mountain View, California</p>
         <p class="role-desc">Designed and implemented an ad-spam detector on the AdSpam team by modeling user queries with hidden Markov models.</p>
       </article>
     </div>
@@ -145,13 +150,15 @@ is_home: true
     <article class="edu-card">
       <span class="edu-period">September 2003 – June 2008</span>
       <h3 class="edu-school">University of California, Riverside</h3>
+      <p class="edu-location">Riverside, California</p>
       <p class="edu-degree">Doctor of Philosophy (Ph.D.), Computer Science</p>
       <p class="edu-note">Recipient of the Dean's Fellowship Award. Research focused on machine learning and artificial intelligence.</p>
     </article>
     <article class="edu-card">
       <span class="edu-period">September 1999 – June 2003</span>
-      <h3 class="edu-school">Zhejiang University, Hangzhou, China</h3>
-      <p class="edu-degree">Bachelor's degree, Computer Science</p>
+      <h3 class="edu-school">Zhejiang University</h3>
+      <p class="edu-location">Hangzhou, China</p>
+      <p class="edu-degree">Bachelor's Degree, Computer Science</p>
       <p class="edu-note">Graduated from the Chu Kochen Honors College.</p>
     </article>
   </div>
@@ -165,9 +172,9 @@ is_home: true
         <h3 class="pub-title">Dimensionality Reduction Algorithms with Applications to Collaborative Data and Images</h3>
         <span class="pub-year">2008</span>
       </div>
-      <p class="pub-meta">Guobiao Mei. <em>Doctoral dissertation</em>, University of California, Riverside, 2008.</p>
+      <p class="pub-meta"><strong>Guobiao Mei</strong>. <em>Doctoral dissertation</em>, University of California, Riverside, 2008.</p>
       <div class="pub-actions">
-        <a class="pill-link" href="/assets/papers/Mei08">
+        <a class="pill-link" href="/assets/papers/Mei08" aria-label="BibTeX and abstract: Dimensionality Reduction Algorithms with Applications to Collaborative Data and Images">
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M16 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8Z"/>
             <path d="M15 3v4a2 2 0 0 0 2 2h4"/>
@@ -177,13 +184,13 @@ is_home: true
           </svg>
           BibTeX / Abstract
         </a>
-        <a class="pill-link" href="/assets/papers/dissertation.pdf">
+        <a class="pill-link" href="/assets/papers/dissertation.pdf" aria-label="Download PDF: Dimensionality Reduction Algorithms with Applications to Collaborative Data and Images">
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
             <polyline points="7 10 12 15 17 10"/>
             <line x1="12" x2="12" y1="15" y2="3"/>
           </svg>
-          PDF
+          PDF (2.0 MB)
         </a>
       </div>
     </article>
@@ -192,9 +199,9 @@ is_home: true
         <h3 class="pub-title">Unsupervised Image Embedding Using Nonparametric Statistics</h3>
         <span class="pub-year">2008</span>
       </div>
-      <p class="pub-meta">Guobiao Mei and Christian R. Shelton. <em>Proceedings of the Nineteenth International Conference on Pattern Recognition</em>, 2008 (<a href="https://doi.org/10.1109/ICPR.2008.4761051">doi:10.1109/ICPR.2008.4761051</a>).</p>
+      <p class="pub-meta"><strong>Guobiao Mei</strong> and Christian R. Shelton. <em>Proceedings of the Nineteenth International Conference on Pattern Recognition</em> (ICPR), 2008 (<a href="https://doi.org/10.1109/ICPR.2008.4761051">doi:10.1109/ICPR.2008.4761051</a>).</p>
       <div class="pub-actions">
-        <a class="pill-link" href="/assets/papers/MeiShe08">
+        <a class="pill-link" href="/assets/papers/MeiShe08" aria-label="BibTeX and abstract: Unsupervised Image Embedding Using Nonparametric Statistics">
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M16 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8Z"/>
             <path d="M15 3v4a2 2 0 0 0 2 2h4"/>
@@ -204,7 +211,7 @@ is_home: true
           </svg>
           BibTeX / Abstract
         </a>
-        <a class="pill-link" href="/assets/papers/icpr08.pdf">
+        <a class="pill-link" href="/assets/papers/icpr08.pdf" aria-label="Download PDF: Unsupervised Image Embedding Using Nonparametric Statistics">
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
             <polyline points="7 10 12 15 17 10"/>
@@ -219,9 +226,9 @@ is_home: true
         <h3 class="pub-title">Visualization of Collaborative Data</h3>
         <span class="pub-year">2006</span>
       </div>
-      <p class="pub-meta">Guobiao Mei and Christian R. Shelton. <em>Proceedings of the Twenty-Second International Conference on Uncertainty in Artificial Intelligence</em>, pp. 341–348, 2006.</p>
+      <p class="pub-meta"><strong>Guobiao Mei</strong> and Christian R. Shelton. <em>Proceedings of the Twenty-Second International Conference on Uncertainty in Artificial Intelligence</em> (UAI), pp. 341–348, 2006.</p>
       <div class="pub-actions">
-        <a class="pill-link" href="/assets/papers/MeiShe06">
+        <a class="pill-link" href="/assets/papers/MeiShe06" aria-label="BibTeX and abstract: Visualization of Collaborative Data">
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M16 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8Z"/>
             <path d="M15 3v4a2 2 0 0 0 2 2h4"/>
@@ -231,7 +238,7 @@ is_home: true
           </svg>
           BibTeX / Abstract
         </a>
-        <a class="pill-link" href="/assets/papers/covis.pdf">
+        <a class="pill-link" href="/assets/papers/covis.pdf" aria-label="Download PDF: Visualization of Collaborative Data">
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
             <polyline points="7 10 12 15 17 10"/>
@@ -246,9 +253,19 @@ is_home: true
         <h3 class="pub-title">Topic Extraction from Item-Level Grades</h3>
         <span class="pub-year">2005</span>
       </div>
-      <p class="pub-meta">Titus Winters, Christian R. Shelton, Tom Payne, and Guobiao Mei. <em>AAAI-05 Workshop on Educational Data Mining</em>, 2005.</p>
+      <p class="pub-meta">Titus Winters, Christian R. Shelton, Tom Payne, and <strong>Guobiao Mei</strong>. <em>AAAI-05 Workshop on Educational Data Mining</em>, 2005.</p>
       <div class="pub-actions">
-        <a class="pill-link" href="/assets/papers/aaai05-w2.pdf">
+        <a class="pill-link" href="/assets/papers/WinShePayMei05" aria-label="BibTeX and abstract: Topic Extraction from Item-Level Grades">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M16 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8Z"/>
+            <path d="M15 3v4a2 2 0 0 0 2 2h4"/>
+            <path d="M10 13H8"/>
+            <path d="M16 17H8"/>
+            <path d="M16 13h-2"/>
+          </svg>
+          BibTeX / Abstract
+        </a>
+        <a class="pill-link" href="/assets/papers/aaai05-w2.pdf" aria-label="Download PDF: Topic Extraction from Item-Level Grades">
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
             <polyline points="7 10 12 15 17 10"/>
@@ -266,17 +283,17 @@ is_home: true
   <div class="hobby-list">
     <div class="hobby-card">
       <span class="on-air-badge"><span class="on-air-dot" aria-hidden="true"></span>On Air</span>
-      <p class="hobby-text">Amateur radio operator in <a href="https://www.levinecentral.com/ham/grid_square.php?Grid=FN42jh">Newton, Massachusetts</a> — FCC call sign <a href="/n1ui">N1UI</a>, active on <a href="https://en.wikipedia.org/wiki/High_frequency">HF</a> (<a href="https://en.wikipedia.org/wiki/Single-sideband_modulation">SSB</a>)</p>
+      <p class="hobby-text">Amateur radio operator in <a href="https://www.levinecentral.com/ham/grid_square.php?Grid=FN42jh">Newton, Massachusetts</a> — FCC call sign <a href="/n1ui/">N1UI</a>, active on <a href="https://en.wikipedia.org/wiki/High_frequency">HF</a> (<a href="https://en.wikipedia.org/wiki/Single-sideband_modulation">SSB</a>).</p>
     </div>
   </div>
 </section>
 
-<footer class="family-banner">
+<aside class="family-banner" aria-label="Family homepages">
   <span class="family-icon" aria-hidden="true">
     <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
       <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
       <polyline points="9 22 9 12 15 12 15 22"/>
     </svg>
   </span>
-  <p>Check out my wife <a href="/jingxu">Jing's homepage</a>, my daughter <a href="/april">April's</a>, or my son <a href="/aiden">Aiden's</a>.</p>
-</footer>
+  <p>Check out my wife <a href="/jingxu/">Jing's homepage</a>, my daughter <a href="/april/">April's</a>, or my son <a href="/aiden/">Aiden's</a>.</p>
+</aside>

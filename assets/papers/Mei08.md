@@ -1,12 +1,12 @@
 ---
 layout: default
-title: "Dimensionality Reduction Algorithms With Applications to Collaborative Data and Images (2008)"
+title: "Dimensionality Reduction Algorithms with Applications to Collaborative Data and Images (2008)"
 structured: true
 ---
 
 <section class="hero-card hero-card-padded" aria-label="Paper overview">
   <span class="hero-eyebrow">Doctoral Dissertation · 2008</span>
-  <h1 class="hero-title-paper">Dimensionality Reduction Algorithms With Applications to Collaborative Data and Images</h1>
+  <h1 class="hero-title-paper">Dimensionality Reduction Algorithms with Applications to Collaborative Data and Images</h1>
   <p class="hero-authors">by <a href="/">Guobiao Mei</a></p>
   <div class="contact-actions">
     <a class="action-pill action-pill-primary" href="/assets/papers/dissertation.pdf">
@@ -34,7 +34,7 @@ structured: true
   <h2 id="heading-abstract" class="section-heading">Abstract</h2>
   <div class="surface-card paper-card">
     <p>General dimensionality reduction techniques play important roles in various fields in machine learning. As a well studied problem, many existing algorithms have achieved wide success in specific fields. In this work, we view this problem from a different viewpoint.</p>
-    <p>We first focuses on collaborative data, which consist of ratings relating two distinct sets of objects: users and items. Much of the work with such data focuses on filtering: predicting unknown ratings for pairs of users and items. In this work, we propose a well-structured Bayesian network to model the collaborative data, and employ loopy belief propagation to estimate parameters of the network and perform filtering tasks. In addition, we are interested in the problem of visualizing the information in the collaborative data. Given all of the ratings, our task is to embed all of the users and items as points in the same Euclidean space. We would like to place users near items that they have rated (or would rate) high, and far away from those they would give low ratings. We pose this problem as a real-valued non-linear Bayesian network and employ Markov chain Monte Carlo and expectation maximization to find an embedding. We present a metric by which to judge the quality of a visualization.</p>
+    <p>We first focus on collaborative data, which consist of ratings relating two distinct sets of objects: users and items. Much of the work with such data focuses on filtering: predicting unknown ratings for pairs of users and items. In this work, we propose a well-structured Bayesian network to model the collaborative data, and employ loopy belief propagation to estimate parameters of the network and perform filtering tasks. In addition, we are interested in the problem of visualizing the information in the collaborative data. Given all of the ratings, our task is to embed all of the users and items as points in the same Euclidean space. We would like to place users near items that they have rated (or would rate) high, and far away from those they would give low ratings. We pose this problem as a real-valued non-linear Bayesian network and employ Markov chain Monte Carlo and expectation maximization to find an embedding. We present a metric by which to judge the quality of a visualization.</p>
     <p>We then extend the visualization framework to images, specifically to embed images. Embedding images into a low dimensional space has a wide range of applications: visualization, clustering, and preprocessing for supervised learning. Traditional dimension reduction algorithms assume that the examples densely populate the manifold. Image databases tend to break this assumption, having isolated islands of similar images instead. Here we extend our framework to achieve the embedding goal of preserving local image similarities based on their scale invariant feature transform (SIFT) vectors. We make no neighborhood assumptions in our embedding. Our algorithm can also embed the images in a discrete grid, useful for many visualization tasks.</p>
   </div>
 </section>
@@ -42,7 +42,7 @@ structured: true
 <section id="bibtex" class="section-block" aria-labelledby="heading-citation">
   <h2 id="heading-citation" class="section-heading">Download &amp; BibTeX Citation</h2>
   <div class="surface-card paper-card">
-    <p>Guobiao Mei (2008). "<strong>Dimensionality Reduction Algorithms With Applications to Collaborative Data and Images.</strong>" <em>Doctoral dissertation</em>, University of California at Riverside. (<a href="/assets/papers/dissertation.pdf">PDF</a>)</p>
+    <p>Guobiao Mei (2008). "<strong>Dimensionality Reduction Algorithms with Applications to Collaborative Data and Images.</strong>" <em>Doctoral dissertation</em>, University of California at Riverside. (<a href="/assets/papers/dissertation.pdf">PDF</a>)</p>
     <div class="bibtex-box">
       <div class="bibtex-header">
         <span>BibTeX</span>
@@ -56,7 +56,7 @@ structured: true
       </div>
 <pre><code>@phdthesis{Mei08,
     author = "Guobiao Mei",
-    title = "Dimensionality Reduction Algorithms With Applications to Collaborative Data and Images",
+    title = "Dimensionality Reduction Algorithms with Applications to Collaborative Data and Images",
     school = "University of California at Riverside",
     schoolabbr = "UC Riverside",
     year = 2008,

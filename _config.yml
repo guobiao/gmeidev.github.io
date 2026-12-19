@@ -1,12 +1,19 @@
-title: Homepage of Guobiao Mei
+title: Guobiao Mei
 author: Guobiao Mei
-description: Computer Scientist, Software Engineer, and Engineering Manager
+description: Senior Staff Software Engineer at Google
+url: https://gmei.dev
 google_analytics: GTM-WF629XDX
 email: gmei@gmei.dev
 linkedin_username: guobiao
+social:
+  name: Guobiao Mei
+  links:
+    - https://www.linkedin.com/in/guobiao/
 plugins:
   - jekyll-seo-tag
 exclude:
   - CNAME
   - README.md
   - AGENTS.md
+  - assets/images/README.md
+  - assets/papers/README.md
